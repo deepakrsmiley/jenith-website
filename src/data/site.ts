@@ -30,14 +30,15 @@ export const companyContact = {
   email: "nexconprecast@gmail.com",
   emailHref: "mailto:nexconprecast@gmail.com",
   address: "Krishnagiri, Tamil Nadu",
+  serviceArea: "All over South India",
 } as const
 
 export const contactChannels = [
-  { label: "Company", value: companyContact.legalName },
   { label: "Phone", value: companyContact.phone, href: companyContact.phoneHref },
   { label: "WhatsApp", value: companyContact.whatsapp, href: companyContact.whatsappHref },
   { label: "Email", value: companyContact.email, href: companyContact.emailHref },
-  { label: "Address", value: companyContact.address },
+  { label: "Office address", value: companyContact.address },
+  { label: "Service area", value: companyContact.serviceArea },
 ] as const
 
 export const credibility = [

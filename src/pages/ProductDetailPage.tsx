@@ -40,7 +40,8 @@ export function ProductDetailPage() {
 
   const gallery: GalleryItem[] = product.gallery.map((image, index) => ({
     id: `${product.slug}-${index}`,
-    title: product.name,
+    title: `Photograph ${index + 1}`,
+    product: product.name,
     image,
     category: "products",
     aspect: "wide",
