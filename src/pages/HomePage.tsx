@@ -27,7 +27,7 @@ export function HomePage() {
   return (
     <>
       <PageMeta
-        title="nexconprecast | Concrete Solutions"
+        title="Nexcon Precast | Concrete Solutions"
         description="Reliable precast concrete and construction material solutions for industrial, commercial, residential, and infrastructure projects."
       />
       <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
@@ -93,7 +93,7 @@ export function HomePage() {
                     sizes="(min-width: 1024px) 33vw, 50vw"
                   />
                 </div>
-                <figcaption className="mt-2 text-sm text-muted">{item.title}</figcaption>
+                <figcaption className="mt-2 text-sm text-muted">{item.product}</figcaption>
               </figure>
             ))}
           </div>

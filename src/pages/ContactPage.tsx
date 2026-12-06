@@ -1,4 +1,4 @@
-import { contactChannels, company } from "@/data/site"
+import { contactChannels, companyContact } from "@/data/site"
 import { QuoteForm } from "@/components/quote/QuoteForm"
 import { FaqList } from "@/components/faq/FaqList"
 import { PageHero } from "@/components/layout/PageHero"
@@ -8,31 +8,45 @@ export function ContactPage() {
   return (
     <>
       <PageMeta
-        title="Contact Us | nexconprecast"
-        description="Contact nexconprecast for precast concrete and construction material quotations. Direct phone and email details are pending confirmation."
+        title="Contact Us | Nexcon Precast"
+        description="Contact Nexcon Precast in Krishnagiri, Tamil Nadu. Call or WhatsApp +91 90436 22274, or email nexconprecast@gmail.com."
       />
       <PageHero
         eyebrow="Contact"
         title="A quiet way to begin."
-        text="Send the project essentials. Direct phone, email, and office details will be published when they are confirmed."
+        text="Call, WhatsApp, or email Nexcon Precast, or send the project essentials through the form."
         image="photo-1497366216548-37526070297c"
       />
       <section className="bg-[#f3efe8] py-20 md:py-28">
         <div className="mx-auto grid w-full max-w-[1180px] items-start gap-8 px-5 sm:px-8 lg:grid-cols-[0.82fr_1.18fr]">
           <aside className="lg:sticky lg:top-[calc(var(--header-offset)+28px)]">
             <div className="rounded-sm bg-[#14110e] px-7 py-9 text-white sm:px-9 sm:py-11">
-              <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-teal">{company.name}</p>
+              <p className="text-[11px] font-medium uppercase tracking-[0.28em] text-teal">{companyContact.legalName}</p>
               <h2 className="mt-4 text-[36px] leading-[1.05] font-semibold tracking-[-0.04em] md:text-[44px]">
                 Write with the project in mind.
               </h2>
               <p className="mt-4 max-w-sm text-[16px] leading-relaxed text-white/60">
-                The form beside this note is the active way to reach nexconprecast. A reply follows technical review.
+                Phone, WhatsApp, and email reach {companyContact.legalName} in {companyContact.address}. A reply follows technical review.
               </p>
               <dl className="mt-10 divide-y divide-white/10">
                 {contactChannels.map((channel) => (
                   <div key={channel.label} className="flex items-baseline justify-between gap-6 py-4">
                     <dt className="text-[17px] text-white">{channel.label}</dt>
-                    <dd className="text-[13px] text-white/45">{channel.value}</dd>
+                    <dd className="text-right text-[13px] break-all text-white/70">
+                      {"href" in channel ? (
+                        <a
+                          href={channel.href}
+                          className="underline decoration-white/25 underline-offset-4 hover:text-white"
+                          {...(channel.href.startsWith("http")
+                            ? { target: "_blank", rel: "noreferrer" }
+                            : {})}
+                        >
+                          {channel.value}
+                        </a>
+                      ) : (
+                        channel.value
+                      )}
+                    </dd>
                   </div>
                 ))}
               </dl>

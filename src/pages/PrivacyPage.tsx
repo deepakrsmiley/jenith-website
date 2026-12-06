@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom"
+import { companyContact } from "@/data/site"
 import { enquiryEndpoint } from "@/lib/enquiry"
 import { PageHero } from "@/components/layout/PageHero"
 import { PageMeta } from "@/components/seo/PageMeta"
@@ -9,13 +10,13 @@ export function PrivacyPage() {
   return (
     <>
       <PageMeta
-        title="Privacy Policy | nexconprecast"
-        description="How nexconprecast handles information submitted through the quotation form."
+        title="Privacy Policy | Nexcon Precast"
+        description="How Nexcon Precast handles information submitted through the quotation form."
       />
       <PageHero
         eyebrow="Privacy Policy"
         title="How quotation details are handled."
-        text="This notice describes the quotation form on this website. It will be updated when verified contact details and a live enquiry service are connected."
+        text="This notice describes the quotation form on this website and how to reach Nexcon Precast about the information you submit."
         image="photo-1486325212027-8081e485255e"
       />
       <article className="bg-white py-16 md:py-24">
@@ -23,7 +24,15 @@ export function PrivacyPage() {
           <section>
             <h2 className="text-2xl text-ink">Who this notice covers</h2>
             <p className="mt-3">
-              The site is published for nexconprecast. A postal address, phone number, and privacy contact will be added here when the company confirms them.
+              The site is published for {companyContact.legalName}, {companyContact.address}. Phone{" "}
+              <a href={companyContact.phoneHref} className="text-navy underline decoration-teal underline-offset-4">
+                {companyContact.phone}
+              </a>
+              . Email{" "}
+              <a href={companyContact.emailHref} className="text-navy underline decoration-teal underline-offset-4">
+                {companyContact.email}
+              </a>
+              .
             </p>
           </section>
           <section>
@@ -37,7 +46,7 @@ export function PrivacyPage() {
             <p className="mt-3">
               {live
                 ? "An enquiry endpoint is configured. Submissions are sent to that service only when it returns a successful response. A failed request is not described as delivered."
-                : "No enquiry endpoint is configured. Valid submissions are stored in this browser under the local key nexcrete-demo-enquiries and are not transmitted to nexconprecast, a CRM, an email service, or WhatsApp. Attachments are not uploaded. Clearing site data removes the local copy."}
+                : "No enquiry endpoint is configured. Valid submissions are stored in this browser under the local key nexcrete-demo-enquiries and are not transmitted to Nexcon Precast, a CRM, an email service, or WhatsApp. Attachments are not uploaded. Clearing site data removes the local copy."}
             </p>
           </section>
           <section>
@@ -55,7 +64,11 @@ export function PrivacyPage() {
           <section>
             <h2 className="text-2xl text-ink">Requests about your information</h2>
             <p className="mt-3">
-              A dedicated privacy contact is not published yet. Use the{" "}
+              For a request about your information, email{" "}
+              <a href={companyContact.emailHref} className="text-navy underline decoration-teal underline-offset-4">
+                {companyContact.email}
+              </a>{" "}
+              or use the{" "}
               <Link to="/quote" className="text-navy underline decoration-teal underline-offset-4">
                 quotation form
               </Link>{" "}

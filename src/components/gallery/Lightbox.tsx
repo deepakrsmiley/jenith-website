@@ -48,8 +48,9 @@ export function Lightbox({ items, index, onClose, onIndex }: LightboxProps) {
       >
         <div className="relative w-full max-w-5xl" onClick={(event) => event.stopPropagation()}>
           <p id={titleId} className="pr-16 text-[13px] font-medium text-white/75">
-            {item.title}
+            {item.product}
           </p>
+          <p className="pr-16 text-[12px] text-white/55">{item.title}</p>
           <Photo
             id={item.image}
             alt={item.alt}

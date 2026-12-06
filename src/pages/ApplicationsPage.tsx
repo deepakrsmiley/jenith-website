@@ -7,8 +7,8 @@ export function ApplicationsPage() {
   return (
     <>
       <PageMeta
-        title="Applications | nexconprecast"
-        description="Possible applications for nexconprecast products across residential, commercial, industrial, infrastructure, drainage, and paving work."
+        title="Applications | Nexcon Precast"
+        description="Possible applications for Nexcon Precast products across residential, commercial, industrial, infrastructure, drainage, and paving work."
       />
       <PageHero
         eyebrow="Applications"

@@ -7,7 +7,7 @@ export function ProductsPage() {
   return (
     <>
       <PageMeta
-        title="Products | nexconprecast"
+        title="Products | Nexcon Precast"
         description="Precast walls, blocks, pavers, kerbs, drains, chambers, water tanks, culverts, crash barriers, cover slabs, and custom concrete products."
       />
       <PageHero

@@ -51,13 +51,20 @@ export function Footer() {
             {contactChannels.map((channel) => (
               <li key={channel.label}>
                 <p className="text-[12px] text-white">{channel.label}</p>
-                <p className="text-[12px] text-white/50">{channel.value}</p>
+                {"href" in channel ? (
+                  <a
+                    href={channel.href}
+                    className="text-[12px] break-all text-white/50 hover:text-white"
+                    {...(channel.href.startsWith("http") ? { target: "_blank", rel: "noreferrer" } : {})}
+                  >
+                    {channel.value}
+                  </a>
+                ) : (
+                  <p className="text-[12px] text-white/50">{channel.value}</p>
+                )}
               </li>
             ))}
           </ul>
-          <p className="mt-5 text-[12px] leading-relaxed text-white/40">
-            Social profiles will be listed after the company confirms the accounts to publish.
-          </p>
         </div>
       </div>
 

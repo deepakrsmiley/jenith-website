@@ -1,15 +1,15 @@
 export const company = {
-  name: "nexconprecast",
+  name: "Nexcon Precast",
   tagline: "Concrete Solutions",
-  division: "nexconprecast",
+  division: "Nexcon Precast",
   summary:
     "Precast concrete and construction material solutions for industrial, commercial, residential, and infrastructure projects.",
   introduction:
-    "nexconprecast is a precast concrete and construction products company focused on quality, reliability, technical understanding, and project-specific solutions. Each enquiry is reviewed against the drawings, application, and details supplied before a commercial proposal is discussed.",
+    "Nexcon Precast is a precast concrete and construction products company focused on quality, reliability, technical understanding, and project-specific solutions. Each enquiry is reviewed against the drawings, application, and details supplied before a commercial proposal is discussed.",
 }
 
 export const announcement =
-  "nexconprecast | Precast concrete | Construction materials | Infrastructure solutions"
+  "Nexcon Precast | Precast concrete | Construction materials | Infrastructure solutions"
 
 export const navItems = [
   { label: "Home", to: "/" },
@@ -21,12 +21,23 @@ export const navItems = [
   { label: "Contact", to: "/contact" },
 ] as const
 
+export const companyContact = {
+  legalName: "Nexcon Precast",
+  phone: "+91 90436 22274",
+  phoneHref: "tel:+919043622274",
+  whatsapp: "+91 90436 22274",
+  whatsappHref: "https://wa.me/919043622274",
+  email: "nexconprecast@gmail.com",
+  emailHref: "mailto:nexconprecast@gmail.com",
+  address: "Krishnagiri, Tamil Nadu",
+} as const
+
 export const contactChannels = [
-  { label: "Phone", value: "To be confirmed" },
-  { label: "WhatsApp", value: "To be confirmed" },
-  { label: "Email", value: "To be confirmed" },
-  { label: "Office address", value: "To be confirmed" },
-  { label: "Service area", value: "To be confirmed" },
+  { label: "Company", value: companyContact.legalName },
+  { label: "Phone", value: companyContact.phone, href: companyContact.phoneHref },
+  { label: "WhatsApp", value: companyContact.whatsapp, href: companyContact.whatsappHref },
+  { label: "Email", value: companyContact.email, href: companyContact.emailHref },
+  { label: "Address", value: companyContact.address },
 ] as const
 
 export const credibility = [

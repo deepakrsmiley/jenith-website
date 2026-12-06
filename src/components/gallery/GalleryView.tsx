@@ -50,8 +50,8 @@ export function GalleryView() {
                 sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
               />
             </button>
-            <span className="mt-3 block text-[15px] font-medium text-ink">{item.title}</span>
-            <span className="mt-1 block text-[12px] text-muted">Works photography</span>
+            <span className="mt-3 block text-[15px] font-medium text-ink">{item.product}</span>
+            <span className="mt-1 block text-[12px] text-muted">{item.title}</span>
           </article>
         ))}
       </div>

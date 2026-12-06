@@ -6,7 +6,7 @@ export function GalleryPage() {
   return (
     <>
       <PageMeta
-        title="Gallery | nexconprecast"
+        title="Gallery | Nexcon Precast"
         description="Illustrative photographs of concrete products, construction, manufacturing, infrastructure, and material close-ups."
       />
       <PageHero

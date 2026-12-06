@@ -22,11 +22,10 @@ export function Introduction() {
               startAt={2}
               showIndex
             />
-            <p className="mt-3 text-[12px] text-muted">Yard and installation photography</p>
           </div>
         </Reveal>
         <Reveal delay={0.08}>
-          <SectionHeading eyebrow="About nexconprecast" title="Building Trust Through Concrete Expertise." text={company.introduction} />
+          <SectionHeading eyebrow={`About ${company.name}`} title="Building Trust Through Concrete Expertise." text={company.introduction} />
           <div className="mt-8 border-t border-line">
             {benefits.map((benefit) => (
               <div key={benefit.number} className="grid grid-cols-[auto_1fr] gap-4 border-b border-line py-4">

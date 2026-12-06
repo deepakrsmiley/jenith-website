@@ -10,15 +10,15 @@ export function AboutPage() {
   return (
     <>
       <PageMeta
-        title="About Us | nexconprecast"
-        description="nexconprecast is a precast concrete and construction products company focused on quality, reliability, and project-specific solutions."
+        title="About Us | Nexcon Precast"
+        description="Nexcon Precast is a precast concrete and construction products company focused on quality, reliability, and project-specific solutions."
       />
       <PageHero
         eyebrow="About Us"
         title="Building trust through concrete expertise."
         text={company.introduction}
-        image="/catalog/precast/solid-unit-yard.jpg"
-        images={["/catalog/precast/solid-unit-yard.jpg", "/catalog/walls/panel-yard.jpg", "/catalog/precast/pedestals.jpg"]}
+        image="/catalog/precast/pedestals.jpg"
+        images={["/catalog/precast/pedestals.jpg", "/catalog/walls/panel-yard.jpg", "/catalog/precast/column-stubs.jpg"]}
       />
       <section className="bg-white py-20 md:py-28">
         <div className="mx-auto grid w-full max-w-[1120px] gap-12 px-5 sm:px-8 lg:grid-cols-[1.1fr_0.9fr]">
@@ -26,14 +26,12 @@ export function AboutPage() {
             <h2 className="text-[2rem] text-ink md:text-[2.5rem]">What the company is prepared to discuss.</h2>
             <div className="mt-6 space-y-4 text-muted">
               <p>
-                nexconprecast works with project teams that need precast concrete and construction materials specified for a particular site. The conversation starts with drawings, quantities, and the intended application.
+                At Nexcon Precast, we believe that strong foundations create lasting structures.
+                Inspired by India's rich architectural heritage and driven by modern construction technology, our vision is to deliver durable, reliable and quality-focused precast concrete solutions.
+                We focus on innovation, precision, strength and consistency in every product. Our aim is to support residential, commercial, industrial and infrastructure development with smarter and more efficient construction solutions.
+                With a commitment to quality and customer satisfaction, Nexcon Precast strives to build products that stand strong for generations.
               </p>
-              <p>
-                Quotations are prepared for builders, contractors, architects, developers, and industrial buyers. Naming those roles describes who the work is for. It is not a list of clients or completed contracts.
-              </p>
-              <p>
-                Founding history, plant capacity, headcount, certifications, and project case studies are omitted until the company provides records that can be published accurately.
-              </p>
+
             </div>
             <ul className="mt-8 flex flex-wrap gap-2">
               {audiences.map((audience) => (

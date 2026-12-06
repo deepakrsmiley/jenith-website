@@ -102,7 +102,7 @@ export const faqs = [
     id: "contact",
     question: "How can customers contact the company?",
     answer:
-      "Use the quotation form on this website. Phone, WhatsApp, email, and office details will be published here once they have been confirmed. Until then, the form is the contact path.",
+      "Call or WhatsApp +91 90436 22274, or email nexconprecast@gmail.com. The office is in Krishnagiri, Tamil Nadu. The quotation form on this website is also available.",
   },
 ] as const
 

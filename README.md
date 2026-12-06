@@ -1,6 +1,6 @@
-# nexconprecast
+# Nexcon Precast
 
-Corporate website for nexconprecast concrete and precast products. The company name on the live pages is nexconprecast.
+Corporate website for Nexcon Precast concrete and precast products. The company name on the live pages is Nexcon Precast.
 
 ## Run locally
 

@@ -345,12 +345,11 @@ export const products: Product[] = [
     summary:
       "Reinforced concrete components designed around approved drawings and project requirements.",
     description: [
-      "Reinforced precast elements are reviewed from approved drawings. The photographs show the kind of unit this category covers: column stubs on foundation pads, pedestals with starter bars, and large solid units with lifting points.",
+      "Reinforced precast elements are reviewed from approved drawings. The photographs show the kind of unit this category covers: column stubs on foundation pads and pedestals with starter bars.",
       "This category covers project elements rather than a fixed product list. If a drawing is still in progress, send the current issue and note what remains to be confirmed.",
     ],
-    image: "/catalog/precast/solid-unit-yard.jpg",
+    image: "/catalog/precast/column-stubs.jpg",
     gallery: [
-      "/catalog/precast/solid-unit-yard.jpg",
       "/catalog/precast/column-stubs.jpg",
       "/catalog/precast/pedestals.jpg",
     ],

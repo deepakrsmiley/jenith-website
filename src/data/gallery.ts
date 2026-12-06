@@ -8,6 +8,7 @@ export type GalleryCategory =
 export type GalleryItem = {
   id: string
   title: string
+  product: string
   image: string
   category: GalleryCategory
   aspect: "wide" | "tall" | "square"
@@ -29,7 +30,6 @@ export const heroFrames = [
   "/catalog/drains/u-drain-covers.jpg",
   "/catalog/tanks/water-tank-lift.jpg",
   "/catalog/walls/relief-panels.jpg",
-  "/catalog/precast/solid-unit-yard.jpg",
   "/catalog/walls/panel-lift.jpg",
   "/catalog/precast/poles.jpg",
 ]
@@ -48,6 +48,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "solid-block-side",
     title: "Solid concrete block",
+    product: "Solid and Hollow Concrete Blocks",
     image: "/catalog/blocks/solid-block-side.jpg",
     category: "closeups",
     aspect: "wide",
@@ -56,6 +57,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "solid-block-top",
     title: "Solid block, top face",
+    product: "Solid and Hollow Concrete Blocks",
     image: "/catalog/blocks/solid-block-top.jpg",
     category: "products",
     aspect: "square",
@@ -64,6 +66,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "retaining-trench",
     title: "Retaining wall in place",
+    product: "Retaining Walls",
     image: "/catalog/walls/retaining-trench.jpg",
     category: "construction",
     aspect: "wide",
@@ -72,6 +75,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "retaining-run",
     title: "Retaining wall run",
+    product: "Retaining Walls",
     image: "/catalog/walls/retaining-run.jpg",
     category: "construction",
     aspect: "tall",
@@ -80,6 +84,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "dish-unit",
     title: "Dish channel unit",
+    product: "Kerb Stones",
     image: "/catalog/kerbs/dish-unit.jpg",
     category: "products",
     aspect: "wide",
@@ -88,6 +93,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "water-tank-lift",
     title: "Precast water tank",
+    product: "Water Tanks",
     image: "/catalog/tanks/water-tank-lift.jpg",
     category: "manufacturing",
     aspect: "wide",
@@ -96,6 +102,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "u-drain-covers",
     title: "U-drain with cover slabs",
+    product: "Precast U-Drains",
     image: "/catalog/drains/u-drain-covers.jpg",
     category: "infrastructure",
     aspect: "wide",
@@ -104,6 +111,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "wall-installation",
     title: "Compound wall installation",
+    product: "Precast Compound Walls",
     image: "/catalog/walls/installation.jpg",
     category: "construction",
     aspect: "wide",
@@ -112,6 +120,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "u-drain-stack",
     title: "Stacked precast U-drains",
+    product: "Precast U-Drains",
     image: "/catalog/drains/u-drain-stack.jpg",
     category: "infrastructure",
     aspect: "tall",
@@ -120,6 +129,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "relief-panels",
     title: "Relief wall panels",
+    product: "Precast Compound Walls",
     image: "/catalog/walls/relief-panels.jpg",
     category: "products",
     aspect: "wide",
@@ -128,6 +138,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "precast-poles",
     title: "Precast poles",
+    product: "Precast Poles",
     image: "/catalog/precast/poles.jpg",
     category: "infrastructure",
     aspect: "tall",
@@ -136,6 +147,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "inspection-chamber",
     title: "Inspection chamber",
+    product: "Chambers",
     image: "/catalog/chambers/inspection-chamber.jpg",
     category: "infrastructure",
     aspect: "tall",
@@ -144,6 +156,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "stone-finish",
     title: "Stone-face wall finish",
+    product: "Precast Compound Walls",
     image: "/catalog/walls/stone-finish.jpg",
     category: "closeups",
     aspect: "tall",
@@ -152,6 +165,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "panel-yard",
     title: "Wall panels in the yard",
+    product: "Precast Compound Walls",
     image: "/catalog/walls/panel-yard.jpg",
     category: "manufacturing",
     aspect: "tall",
@@ -160,6 +174,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "panel-lift",
     title: "Compound wall panel lift",
+    product: "Precast Compound Walls",
     image: "/catalog/walls/panel-lift.jpg",
     category: "construction",
     aspect: "wide",
@@ -168,22 +183,16 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "pedestals",
     title: "Precast pedestals",
+    product: "RCC Precast Elements",
     image: "/catalog/precast/pedestals.jpg",
     category: "products",
     aspect: "wide",
     alt: "Precast concrete pedestals with starter bars and side pockets.",
   },
   {
-    id: "solid-unit-yard",
-    title: "Solid precast unit",
-    image: "/catalog/precast/solid-unit-yard.jpg",
-    category: "manufacturing",
-    aspect: "wide",
-    alt: "Large solid precast concrete unit standing in the casting yard.",
-  },
-  {
     id: "column-stubs",
     title: "Precast column stubs",
+    product: "RCC Precast Elements",
     image: "/catalog/precast/column-stubs.jpg",
     category: "construction",
     aspect: "wide",
@@ -192,6 +201,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "dish-channel",
     title: "Water dish channel",
+    product: "Kerb Stones",
     image: "/catalog/kerbs/dish-channel.jpg",
     category: "products",
     aspect: "square",
@@ -200,6 +210,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "half-batter",
     title: "Half batter kerb",
+    product: "Kerb Stones",
     image: "/catalog/kerbs/half-batter.jpg",
     category: "closeups",
     aspect: "square",
@@ -208,6 +219,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "bullnose-sheet",
     title: "Bullnose kerb",
+    product: "Kerb Stones",
     image: "/catalog/kerbs/bullnose-sheet.jpg",
     category: "products",
     aspect: "wide",
@@ -216,6 +228,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "half-batter-sheet",
     title: "Half batter kerb profile",
+    product: "Kerb Stones",
     image: "/catalog/kerbs/half-batter-sheet.jpg",
     category: "products",
     aspect: "wide",
@@ -224,6 +237,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: "flush-sheet",
     title: "Flush kerb",
+    product: "Kerb Stones",
     image: "/catalog/kerbs/flush-sheet.jpg",
     category: "products",
     aspect: "wide",
