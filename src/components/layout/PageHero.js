@@ -1,0 +1,7 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import { Link } from "react-router-dom";
+import { ImageCycle } from "@/components/ui/ImageCycle";
+export function PageHero({ eyebrow, title, text, image, images }) {
+    const frames = images && images.length > 0 ? images : [image];
+    return (_jsxs("section", { className: "relative isolate min-h-[520px] overflow-hidden bg-black text-white", children: [_jsx("div", { className: "absolute inset-0", children: _jsx(ImageCycle, { images: frames, alt: "", priority: true, frameClassName: "h-full w-full", className: "h-full w-full object-cover", interval: 7000, sizes: "100vw" }) }), _jsx("div", { className: "absolute inset-0 bg-gradient-to-b from-black/65 via-black/45 to-[#14110e]/90" }), _jsxs("div", { className: "relative mx-auto flex min-h-[560px] w-full max-w-[980px] flex-col justify-end px-6 py-20 text-center sm:px-8 md:py-28", children: [_jsxs("p", { className: "text-[11px] font-medium tracking-[0.28em] text-white/70 uppercase", children: [_jsx(Link, { to: "/", className: "hover:text-white", children: "Home" }), _jsx("span", { className: "px-3 text-[#c4a574]", children: "/" }), _jsx("span", { className: "text-[#e4d3b8]", children: eyebrow })] }), _jsx("h1", { className: "mt-5 text-[46px] leading-[0.96] font-medium text-white md:text-[72px]", children: title }), _jsx("p", { className: "mx-auto mt-6 max-w-xl text-[16px] leading-[1.7] font-light text-white/75 sm:text-[18px]", children: text })] })] }));
+}

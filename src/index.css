@@ -155,6 +155,65 @@ section[id] {
   }
 }
 
+/* Hollinmere Estate tokens. Scoped so the Nexcon pages keep their own type and muted colour. */
+.hollinmere {
+  --background: #f3efe8;
+  --foreground: #22161a;
+  --card: #faf8f3;
+  --card-foreground: #22161a;
+  --primary: #6b1f33;
+  --primary-foreground: #f8ede9;
+  --secondary: #e6ded0;
+  --secondary-foreground: #22161a;
+  --muted: #ebe5da;
+  --muted-foreground: #5f5458;
+  --accent: #a8b07c;
+  --accent-foreground: #22161a;
+  --border: #d8cfbf;
+  --ring: #6b1f33;
+  --radius: 0.25rem;
+  --font-sans: "Schibsted Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Newsreader", ui-serif, Georgia, serif;
+  --color-muted: #ebe5da;
+  --border-width: 1px;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    @keyframes cpui-rise {
+      from {
+        opacity: 0;
+        translate: 0 1rem;
+      }
+    }
+
+    .hollinmere section :is(h1, h2):not([style]):not([class*="translate-"]):not(nav *):not(header *):not([class*="animate-"] *) {
+      animation: cpui-rise linear backwards;
+      animation-timeline: view();
+      animation-range: entry 0% cover 22%;
+    }
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

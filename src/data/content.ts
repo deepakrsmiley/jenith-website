@@ -141,7 +141,7 @@ export const applications = [
     slug: "landscaping",
     title: "Landscaping and external paving",
     caption: "Interlocking pavers and kerb edges for walkways, parking, and landscaped external spaces.",
-    image: "/kerbs/roadside.jpg",
+    image: "/catalog/pavers/installation.jpg",
   },
 ] as const
 

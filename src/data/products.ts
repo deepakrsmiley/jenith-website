@@ -114,12 +114,8 @@ export const products: Product[] = [
       "Name the paver type, the thickness, and the traffic the surface must take. Colour, laying pattern, and edge conditions can be included when they are already decided.",
       "Rubber-mould pavers are the standard interlocking unit. Hydraulic pavers are for heavier pressing and tighter tolerances. Grass pavers leave openings for turf. Flexi pavers follow a curve or an irregular edge.",
     ],
-    image: "photo-1416331108676-a22ccb276e35",
-    gallery: [
-      "photo-1416331108676-a22ccb276e35",
-      "photo-1600566753190-17f0baa2a6c3",
-      "photo-1600585154340-be6161a56a0c",
-    ],
+    image: "/catalog/pavers/installation.jpg",
+    gallery: ["/catalog/pavers/installation.jpg"],
     parameters: [
       { label: "Thickness", detail: "Paver thickness required for the surface." },
       { label: "Shape", detail: "The unit shape specified for the area." },
@@ -293,8 +289,12 @@ export const products: Product[] = [
       "Crash-barrier enquiries need the profile, unit length, and the road or site condition the barrier is for. A named containment level or drawing is the usual starting point.",
       "End units, connections, and any reflective or joint details should be noted when the layout is already known.",
     ],
-    image: "photo-1531834685032-c34bf0d84c77",
-    gallery: ["photo-1531834685032-c34bf0d84c77", "photo-1477959858617-67f85cf4f1df", "photo-1541888946425-d81bb19240f5"],
+    image: "/catalog/barriers/installed.jpg",
+    gallery: [
+      "/catalog/barriers/installed.jpg",
+      "/catalog/barriers/lift.jpg",
+      "/catalog/barriers/casting.jpg",
+    ],
     parameters: [
       { label: "Profile", detail: "The barrier section named on the drawing or specification." },
       { label: "Length", detail: "Unit length and the total run to be supplied." },
@@ -311,8 +311,12 @@ export const products: Product[] = [
       "Box culverts are quoted from the internal opening, the wall and slab thickness, the unit length, and the earth and traffic load over the unit.",
       "Invert level, skew, and how units join are taken from the civil drawing. Cover slabs are a separate product when the opening is not a closed box.",
     ],
-    image: "photo-1504307651254-35680f356dfd",
-    gallery: ["photo-1504307651254-35680f356dfd", "photo-1541888946425-d81bb19240f5", "photo-1429497419816-9ca5cfb4571a"],
+    image: "/catalog/culverts/unit.jpg",
+    gallery: [
+      "/catalog/culverts/unit.jpg",
+      "/catalog/culverts/yard.jpg",
+      "/catalog/culverts/row.jpg",
+    ],
     parameters: [
       { label: "Internal opening", detail: "Clear width and height of the box." },
       { label: "Thickness", detail: "Wall, roof, and base thickness on the drawing." },

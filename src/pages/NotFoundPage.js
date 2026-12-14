@@ -1,0 +1,6 @@
+import { Fragment as _Fragment, jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import { Link } from "react-router-dom";
+import { PageMeta } from "@/components/seo/PageMeta";
+export function NotFoundPage() {
+    return (_jsxs(_Fragment, { children: [_jsx(PageMeta, { title: "Page not found | Nexcon Precast", description: "The requested Nexcon Precast page could not be found." }), _jsx("section", { className: "bg-white px-5 py-24 sm:px-8", children: _jsxs("div", { className: "mx-auto max-w-xl", children: [_jsx("p", { className: "text-[13px] font-medium text-teal", children: "404" }), _jsx("h1", { className: "mt-3 text-[40px] leading-[1.08] font-semibold tracking-[-0.03em] text-ink", children: "This page is not on the site." }), _jsx("p", { className: "mt-4 text-[17px] text-muted", children: "The address may be out of date. Return to the homepage or open the product catalogue." }), _jsxs("div", { className: "mt-8 flex flex-wrap gap-3", children: [_jsx(Link, { to: "/", className: "inline-flex h-12 items-center bg-ink px-6 text-[11px] font-medium uppercase tracking-[0.18em] text-[#faf7f2]", children: "Home" }), _jsx(Link, { to: "/products", className: "inline-flex h-12 items-center bg-[#ebe4da] px-6 text-[11px] font-medium uppercase tracking-[0.18em] text-ink", children: "Products" })] })] }) })] }));
+}
